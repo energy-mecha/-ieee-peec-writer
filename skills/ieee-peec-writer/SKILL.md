@@ -43,6 +43,7 @@ Infer the target journal from the prompt or ask briefly if ambiguous. Load the r
    - Equations: `(1)` mid-sentence; `Equation (1)` at sentence start. Never write `Eq. (1)`.
    - Tables: `Table I` in prose; `TABLE I` in captions.
    - Placement: Figures and tables always sit at the top or the bottom of a page or column, never in the middle of the text flow (IEEE layout). On page 1 the top is just below the abstract. Place each one on or after the page of its first citation.
+   - No blank space at column ends: every column runs to the bottom margin (only the last column of the paper may end short). Do not leave a column short to keep a heading, a figure anchor or a paragraph together. Let paragraphs and the reference list break across columns.
    - Symbols: Italicize scalar variables ($L_k$, $f_s$, $V_{\text{in}}$, $T_e$, $\mu_r$); keep units, operators, and descriptive subscripts roman ($\text{kHz}$, $\text{rms}$, $C_{\text{oss}}$, $R_{\text{core}}$). Never start a sentence with a bare symbol (`The leakage inductance Lk...`, not `Lk...`).
    - References: Separate brackets (`[1], [2]` or `[1]–[3]`); place punctuation after brackets.
 
