@@ -13,6 +13,7 @@ Run this checklist silently before finalizing any drafted or edited section, and
 
 ## 2. IEEE Formatting & Mathematical Hygiene (All Journals)
 - [ ] `Fig. X` mid-sentence and, by the IEEE template default, at sentence start (use `Figure X` there only on user or template request, one form throughout); `(X)` mid-sentence, `Equation (X)` at sentence start; `Table X` in prose; `TABLE X` in captions.
+- [ ] Every figure and table sits at the top or the bottom of a page or column (never mid-text), on or after the page of its first citation.
 - [ ] No sentence begins with a bare variable symbol (`L_min`, `k_b`, `N_1`).
 - [ ] Every symbol is defined upon first use and never reused for two distinct physical quantities (e.g., distinguish main core effective area $A_e$ or $A_c$ from insert fringing area $A_{e,b}$; unify position variable $d$ vs. $s$).
 - [ ] Units follow IEEE spacing (`100 kHz`, `3 kW`, `400 V`, `70 mm x 19.6 mm x 10.7 mm`; hyphenated only as compound modifiers like `3-kW prototype`, `100-kHz sweep`).
